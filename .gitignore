@@ -50,3 +50,12 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Compiled executables
+*.exe
+*.out
+
+# Auto-generated runtime data and binary logs
+aircraft.txt
+virus_sw80.txt
+flights.dat
