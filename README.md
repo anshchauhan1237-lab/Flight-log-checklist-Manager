@@ -12,5 +12,5 @@ Manual pre-flight checklists and paper flight logs are prone to skipped safety c
 
 ## Compilation & Execution (Windows / MinGW GCC)
 ```bash
-gcc -Wall -Wextra flight_manager.c -o flight_manager.exe
+gcc flight_manager.c -o flight_manager.exe
 ./flight_manager.exe
